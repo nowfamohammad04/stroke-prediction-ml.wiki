@@ -1,4 +1,4 @@
-Wel# Stroke Prediction System 🧠
+Stroke Prediction System 🧠
 
 ## 📌 Overview
 This project predicts the risk of stroke using machine learning.
@@ -22,8 +22,6 @@ This project predicts the risk of stroke using machine learning.
 ## 📊 How It Works
 User enters health details → Model processes → Prediction result is shown
 
-## 📸 Screenshots
-(Add your screenshots here later)
-
+[text](url)
 ## 👨‍💻 Author
 Mohammad Nowfa
