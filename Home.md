@@ -22,6 +22,6 @@ This project predicts the risk of stroke using machine learning.
 ## 📊 How It Works
 User enters health details → Model processes → Prediction result is shown
 
-https://stroke-prediction-ai.streamlit.app/)
+https://stroke-prediction-ai.streamlit.app/
 ## 👨‍💻 Author
 Mohammad Nowfa
